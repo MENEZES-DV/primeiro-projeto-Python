@@ -15,16 +15,6 @@ while True:
 
         tarefas = []
 
-        tarefas.append("Conferir e-mails")
-        tarefas.append("Organizar agenda")
-        tarefas.append("Atualizar relatórios")
-        tarefas.append("Revisar projetos")
-        tarefas.append("Preparar apresentação")
-        tarefas.append("Contato com fornecedores")
-        tarefas.append("Fazer backup")
-        tarefas.append("Atualizar softwares")
-        tarefas.append("Planejar dia seguinte")
-
         def add_tarefa():
             adicionar = input("DIGITE A TAREFA QUE DESEJA ADICIONAR: ")
             tarefas.append(adicionar)
